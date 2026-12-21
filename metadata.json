@@ -1,0 +1,10 @@
+{
+  "name": "Remix Remix Remix Crisis Core - AI-Based Disaster Management System",
+  "description": "Dual-interface emergency response and disaster management platform featuring predictive early warning, GIS situational awareness, AI verification, smart SOS dispatch, and operations center.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
